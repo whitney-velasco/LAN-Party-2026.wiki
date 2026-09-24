@@ -1,1 +1,4 @@
-1. Welcome to the LAN-Party-2026 wiki!
+#Lista de Utilizadores
+-Participantes: (Estudantes,pessoas curiosios, etc);
+-Organizadores;
+-Administradores;
