@@ -1,0 +1,2 @@
+#Restrições do sistema
+-
