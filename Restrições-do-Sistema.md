@@ -4,7 +4,7 @@
 
 - 02 A password deve ter um numero exato de caracteres;
 
-- 03 Cada utilizador deve ter uma conta;
+- 03 Cada utilizador deve ter uma conta no caso de ser parte do evento ou torneios;
 
 - 04 O sistema deve ser seguro, deve permitir que os dados do utilizador estejam seguros;
 
