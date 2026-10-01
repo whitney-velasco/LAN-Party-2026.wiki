@@ -35,3 +35,7 @@
 - 17 Capacidade de utilizador fazer pull request para adicionar ou eliminar sua participação num torneio
 
 - 18 Temporizador de tempo sem acções do utilizador para optimização de recursos (excepto quando o utilizador está a reproducir um stream)
+
+- 19 Os dados obrigatórios não podem ficar vazios ou incompletos durante o cadastro ou inscrição.
+
+- 20 O sistema deve garantir que cada inscrição possua um identificador único, de forma a evitar duplicados.
