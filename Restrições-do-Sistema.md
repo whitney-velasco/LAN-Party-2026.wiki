@@ -2,7 +2,7 @@
 
 1.O sistema deve permitir que ao se cadastrar, o utilizador introduza o nome completo, caso nao seja, o sistema impede;
 
-2.O password deve ter um numero exato de caracteres;
+2.A password deve ter um numero exato de caracteres;
 
 3.Cada utilizador deve ter uma conta;
 
@@ -20,6 +20,5 @@
 
 10.O participante so pode se inscrever em torneiros que estejam disponiveis para a incricao;
 
-11.O sistema devera funcionar de forma adequada para suportar a utilizacao simultanea por varios utilizadores durante o evento; 
+11.O sistema devera funcionar de forma adequada para suportar a utilizacao simultanea de varios utilizadores durante o evento; 
 
-12.O sitema deve permtir 
