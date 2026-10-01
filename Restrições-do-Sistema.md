@@ -34,4 +34,4 @@
 
 - 17 Os dados obrigatórios não podem ficar vazios ou incompletos durante o cadastro ou inscrição.
 
-- 18 O sistema deve garantir que cada inscrição possua um identificador único, de forma a evitar duplicados. (Funcionalidade)
+- 18 O sistema deve garantir que cada inscrição possua um identificador único, de forma a evitar duplicados. (Funcionalidade) XXX
