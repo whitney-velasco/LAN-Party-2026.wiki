@@ -30,7 +30,7 @@
 
 - 15 Capacidade de utilizador fazer pull request para adicionar ou eliminar sua participação num torneio XXX
 
-- 16 Temporizador de tempo sem acções do utilizador para optimização de recursos (excepto quando o utilizador está a reproducir um stream) X
+- 16 Temporizador de tempo sem acções do utilizador para optimização de recursos (excepto quando o utilizador está a reproducir um stream) XXX
 
 - 17 Os dados obrigatórios não podem ficar vazios ou incompletos durante o cadastro ou inscrição.
 
