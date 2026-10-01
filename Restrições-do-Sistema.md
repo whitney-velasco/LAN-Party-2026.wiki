@@ -8,13 +8,13 @@
 
 - 04 O sistema deve ser seguro, deve permitir que os dados do utilizador estejam seguros;
 
-- 05 O sistema deve mostrar o estado de pagamento;
+- 05 O sistema deve mostrar o estado de pagamento; XXX
 
-- 06 O sistema deve recusar certas idades, por exemplo idade < 18 durante o cadastro;
+- 06 O sistema deve recusar certas idades, por exemplo idade < 18 durante o cadastro; XXX
 
 - 07 O sistema deve permitir a gestao dos 5000 participantes;
 
-- 08 O participante so pode se inscrever em torneiros que estejam disponiveis para a incricao;
+- 08 O participante so pode se inscrever em torneiros que estejam disponiveis para a incricao; XXX
 
 - 09 O sistema devera funcionar de forma adequada para suportar a utilizacao simultanea de varios utilizadores durante o evento;
 
@@ -22,16 +22,16 @@
 
 - 11 Implementação de método de pagamento online de fácil acceso ao cliente (métodos standart de visa/mastercard e posibilidade de MBWay)
 
-- 12 Base de dados dos utilizadores para fácil manejo da web desde administração
+- 12 Base de dados dos utilizadores para fácil manejo da web desde administração XXX
 
-- 13 Posibilidade de streaming e reproducção de vídeo (visualização de torneios e streaming destes por parte dos admin users)
+- 13 Posibilidade de streaming e reproducção de vídeo (visualização de torneios e streaming destes por parte dos admin users) XXX
 
-- 14 Sheet de cronograma dos eventos para mostrar ao utilizador
+- 14 Sheet de cronograma dos eventos para mostrar ao utilizador XXX
 
-- 15 Capacidade de utilizador fazer pull request para adicionar ou eliminar sua participação num torneio
+- 15 Capacidade de utilizador fazer pull request para adicionar ou eliminar sua participação num torneio XXX
 
-- 16 Temporizador de tempo sem acções do utilizador para optimização de recursos (excepto quando o utilizador está a reproducir um stream)
+- 16 Temporizador de tempo sem acções do utilizador para optimização de recursos (excepto quando o utilizador está a reproducir um stream) X
 
 - 17 Os dados obrigatórios não podem ficar vazios ou incompletos durante o cadastro ou inscrição.
 
-- 18 O sistema deve garantir que cada inscrição possua um identificador único, de forma a evitar duplicados.
+- 18 O sistema deve garantir que cada inscrição possua um identificador único, de forma a evitar duplicados. (Funcionalidade)
