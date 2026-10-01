@@ -16,6 +16,10 @@
 
 8.O sistema deve permitir a gestao dos 5000 participantes;
 
-9.O participante so pode se inscrever em torneiros que estejam disponiveis para a incricao;
+9.Gestao das inscricoes;
 
-10.O sistema devera funcionar de forma adequada para suportar a utilizacao simultanea por varios utilizadores durante o evento; 
+10.O participante so pode se inscrever em torneiros que estejam disponiveis para a incricao;
+
+11.O sistema devera funcionar de forma adequada para suportar a utilizacao simultanea por varios utilizadores durante o evento; 
+
+12.O sitema deve permtir 
