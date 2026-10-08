@@ -12,7 +12,7 @@ Requisitos para utilizador base:
 
 - **RU06:** Ofrecer a opção de reserva para pagamento em dinheiro ao momento de assistir ao evento
 
-- **RU07:** Dar a ppção de um utilizador registrado para postular na participação dentro de um torneio com tempo mínimo de anticipação
+- **RU07:** Dar a opção de um utilizador registrado para candidatar-se na participação dentro de um torneio com tempo mínimo de anticipação
 
 - **RU08:** Fornecer a opção de que um jogador inscrito poda sair de um torneio com um tempo mínimo de anticipação
 
