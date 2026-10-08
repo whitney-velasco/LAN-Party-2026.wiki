@@ -1,23 +1,31 @@
 Requisitos para utilizador base:
 
-- **RU01:** Sistema de Log-In e Registos de Utilizadores, incluindo conexão com a rede da UÉ para verificação de entes parte da mesma
+- **RU01:** Dar um register-system para utilizadores novos 
 
-- **RU02:** Lista ordenada e detalhada dos torneios a ocorrer com data, hora, jogo, participantes e resultados
+- **RU02:** Ofrecer um sistema de Log-In para utilizadores já registrados
 
-- **RU03:** Sistema de inscrições para assistir ao evento, assim mesmo como sistema de pago online ou reserva para pagamento em dinheiro
+- **RU03:** Disponibilizar uma lista ordenada e detalhada dos torneios a ocorrer com data, hora, jogo, participantes e resultados
 
-- **RU04:** Opção de um utilizador registrado pode postular para participar dentro de um torneio com tempo de anticipação, assim mesmo um jogador inscrito deve ter a posibilidade de sair de um torneio com um tempo mínimo de anticipação
+- **RU04:** Ofrecer um sistema de inscrições para assistir ao evento
 
-- **RU05:** Serviço de olhar os torneios live mentras estão a correr, seja utilizador registrado ou não
+- **RU05:** Dar um sistema de pago online para assistir ao evento
+
+- **RU06:** Ofrecer a opção de reserva para pagamento em dinheiro ao momento de assistir ao evento
+
+- **RU07:** Dar a ppção de um utilizador registrado para postular na participação dentro de um torneio com tempo mínimo de anticipação
+
+- **RU08:** Fornecer a opção de que um jogador inscrito poda sair de um torneio com um tempo mínimo de anticipação
+
+- **RU09:** Dar um espaço dentro da página de streamings dos torneios mentras estão a correr para o utilizador registrado ou não registrado
 
 Requisitos para utilizador tipo Gestor : 
 
-- **RU06:** Para os gestores dar um sistema para gerir solicitudes de possíveis visitantes
+- **RU10:** Fornecer um sistema de gestão de solicitudes de assistencia ao evento
 
-- **RU07:** Listagem de solicitudes de possíveis participantes de torneios com posibilidade de aceitar o recusar as solicitudes
+- **RU11:** Dar a posibilidade da gestão das solicitudes de participação dentro dos torneios com capacidade de aceitar ou recusar estas
 
-- **RU08:** Capacidade de criar torneios novos ou cancelar os planeados
+- **RU12:** Capacidade de criar torneios novos ou cancelar os planeados
 
-- **RU09:** Agenda modificable e escalable do evento para mostrar aos assistentes na página
+- **RU13:** Fornecer uma agenda modificable e escalable do evento para mostrar aos assistentes na página
 
-- **RU10:** Entregar ao final do dia uma lista das reservas para fazer pagamento em dinheiro de futuros visistantes ao evento
+- **RU14:** Entregar ao final do dia uma lista das reservas para fazer pagamento em dinheiro de futuros visistantes ao evento
