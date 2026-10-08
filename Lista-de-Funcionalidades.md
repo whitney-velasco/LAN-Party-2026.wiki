@@ -12,7 +12,7 @@ Func.5:Inscriçao no torneiro
 
 Func.6:Gerir Torneiros;
 
-Func.7.Geiri informações do torneiro;
+Func.7.Gerie informações do torneiro;
 
 Func.8:Gerir Participantes;
 
