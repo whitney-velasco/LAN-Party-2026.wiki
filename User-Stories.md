@@ -1,8 +1,1 @@
-2. Utilizador registrado entra na secção de candidaturas e selecciona "candidatar-se num torneio", aparece uma lista dos torneios com os repectivos jogos e o utilizador selecciona um e só um. Entra num forms para preencher a informação pedida: Nome, idade, número de cartão cidadão e fotografía do cartão. Depois de submitir a sua solicitud o utilizador vai a receber um email confirmando a sua solicitud e informando que as atualizações serán enviadas via e-mail.
-      - Se o torneio estiver cheio: O utilizador não vai a poder seleccionar o torneio no listagem (não é clickeable e está de cor vermelho)
-      - Se o torneio é cancelado: O utilizador vai a recever um email notificando o cancelamento do evento e vai a recever recomendações de torrneios de jogos similares no mesmo e-mail.
-
-4. Utilizador de tipo gestor selecciona o botão de "solicitudes" onde vai a encontrar duas categorías de solicitudes "asistentes" e "participantes", o gestor selecciona a opção de "participantes" y encontrará um listagem das solicitudes com nomes visibles e um cuadrado com cor branco se a solicitud "ainda não foi evaluada", no caso de seleccionar no nome do possível participante vai a abrir uma janela emergente com o nome do participante, idade, número de cartão cidadão e a fotografía desde mesmo e na parte inferior tendrá um menú onde pode seleccionar dois opções "aprovar" e "recusar", o gestor selecciona aprovar e dentro do listagem de solicitudes aparece esta com o cuadrado de cor "verde"
-     - Se o jogador quere cancelar sua participação: outra user storie
-
-6. Utilizador entra na pagina, ao abrir aparecen os espaços para preenchir e fazer log-in, debaixo a opção de registrar-se e na parte de cima da página aparece um botão com o nome de "Torneios", o utilizador selecciona Torneios e entra num
+hola
