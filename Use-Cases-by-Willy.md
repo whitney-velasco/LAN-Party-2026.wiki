@@ -1,5 +1,5 @@
 J-User : Jogador,UE-User: Utilizador da Universidade, R-User: Utilizador registrado, Non R-User: Utilizador no registrado, Ad : Administrador, Gs: Gestor de Torneio
-1.  
+- 1.  
 - Name : Inscriverse para assistir ao Evento.
 - Actor: UÉ User, User.
 
