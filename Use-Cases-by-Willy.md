@@ -18,16 +18,18 @@ J-User : Jogador,UE-User: Utilizador da Universidade, R-User: Utilizador registr
 
 Extensões:
 
-- 5.a) Utilizador selecciona cartão e coloca informação do cartão
+- 5.a.0) Utilizador selecciona cartão e coloca informação do cartão
 - 5.a.1) Utilizador coloca informação do cartão
 - 5.a.2) Sistema verifica a informação dada
 
-- 5.b) Utilizador selecciona mbway e coloca número de telemóvel
+
+- 5.b.0) Utilizador selecciona mbway e coloca número de telemóvel
 - 5.b.1) Utilizador coloca número de telemóvel
 - 5.b.2) Sistema manda solicitude de cobro ao MB-Way
 - 5.b.3) Utilizador confirma que autorizó o pago
 
-- 5.c) Utilizador selecciona pago presencial    
+
+- 5.c.0) Utilizador selecciona pago presencial    
 - 5.c.1) Utilizador é redireccionado para escolher entre ponto de pago de preferencia (mostra pontos específicos de venda dentro do mapa do sitio do evento)
 - 5.c.2) Utilizador selecciona posto de preferencia
 - 5.c.3) Sistema brinda uma lista de opções de horas para dar uma ideia da hora do pago (as horas são a partir das 10am e tem um interludio de 1h)
