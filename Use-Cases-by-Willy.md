@@ -19,28 +19,28 @@ J-User : Jogador,UE-User: Utilizador da Universidade, R-User: Utilizador registr
 Extensões:
 
 5.a) Utilizador selecciona cartão
-- 1 Utilizador coloca informação do cartão
-- 2 Sistema verifica a informação dada, retorna ao paso 6
+1. Utilizador coloca informação do cartão
+2. Sistema verifica a informação dada, retorna ao paso 6
 
 
 5.b) Utilizador selecciona mb-way
-- 1 Utilizador coloca número de telemóvel
-- 2 Sistema manda solicitude de cobro ao MB-Way
-- 3 Utilizador confirma que autorizó o pago, retorna ao paso 6
+1. Utilizador coloca número de telemóvel
+2. Sistema manda solicitude de cobro ao MB-Way
+3. Utilizador confirma que autorizó o pago, retorna ao paso 6
 
 
 5.c) Utilizador selecciona pago presencial 
-- 1 Utilizador é redireccionado para escolher entre ponto de pago de preferencia (mostra pontos específicos de venda dentro do mapa do sitio do evento)
-- 2 Utilizador selecciona posto de preferencia
-- 3 Sistema brinda uma lista de opções de horas para dar uma ideia da hora do pago (as horas são a partir das 10am e tem um interludio de 1h)
-- 4 Utilizador confirma a ora deseada
-- 5 Sistema confirma reserva de pagamento
-- 6 Sistema envia e-mail de confirmação da informação da reserva, retorna ao paso 9
+1. Utilizador é redireccionado para escolher entre ponto de pago de preferencia (mostra pontos específicos de venda dentro do mapa do sitio do evento)
+2. Utilizador selecciona posto de preferencia
+3. Sistema brinda uma lista de opções de horas para dar uma ideia da hora do pago (as horas são a partir das 10am e tem um interludio de 1h)
+4. Utilizador confirma a ora deseada
+5. Sistema confirma reserva de pagamento
+6. Sistema envia e-mail de confirmação da informação da reserva, retorna ao paso 9
 
 6.a) Sistema de pago falhou
-- 1 Sistema mostra mensagem de pago não efectuado
-- 2 Utilizador clica em "aceitar"
-- 3 Sistema redericciona ao utilizador ao paso 4
+1. Sistema mostra mensagem de pago não efectuado
+2. Utilizador clica em "aceitar"
+3. Sistema redericciona ao utilizador ao paso 4
 
 
 - 2. **Use Case**
