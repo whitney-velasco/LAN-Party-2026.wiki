@@ -1,6 +1,6 @@
 J-User : Jogador,UE-User: Utilizador da Universidade, R-User: Utilizador registrado, Non R-User: Utilizador no registrado, Ad : Administrador, Gst: Gestor de Torneio
 
-_- 1. Use Case_
+- 1. **Use Case**
 
 **Nome**: Inscriverse para assistir ao Evento
 
