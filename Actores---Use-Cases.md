@@ -11,7 +11,7 @@
 1.Login: 
 a) O jogador vai entrar no link
 b) Apos entrar no link o jogador clica em login caso ainda nao tenha uma conta criada, vai preencher os seus dados pessoais
-c) O jogador vai colocar o seu nome completo, uma palavra passe(CAao nao cumpra com os requisitos da palavra passe ex 8 caracteres, dois especiais) O sistema nega e o jogador deve criar outra palavra passe.
+c) O jogador vai colocar o seu nome completo, uma palavra passe(Caso nao cumpra com os requisitos da palavra passe ex 8 caracteres, dois especiais) O sistema nega e o jogador deve criar outra palavra passe.
 d) Depois de criar uma pass word o jogador deve confirmar
 e) Dpois de ter criado a sua conta o jogador recebe uma mensagemm, CONTA CRIADA COM SUCESSO
 -Caso o jogador ja tenta uma conta criada e nao se lembre mais da password ele pode clicar em recuperar senha.
