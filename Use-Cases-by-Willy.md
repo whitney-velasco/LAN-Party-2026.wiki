@@ -1,7 +1,7 @@
-J-User : Jogador, R-User: Utilizador registrado, Non R-User: Utilizador no registrado, Ad : Administrador, Gs: Gestor de Torneio
+J-User : Jogador,UE-User: Utilizador da Universidade, R-User: Utilizador registrado, Non R-User: Utilizador no registrado, Ad : Administrador, Gs: Gestor de Torneio
 
-1. Name : Inscriverse para assistir ao Evento
-   Actor: UÉ User, User
+1. Name : Inscriverse para assistir ao Evento.
+   Actor: UÉ User, User.
 
 2. Name: Ingresar para ver um torneio
    Actor: UÉ User, R-User, Non R-User
