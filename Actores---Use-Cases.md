@@ -8,6 +8,7 @@
 
 
 **Identificar os Use Cases do sistema:**
+
 1.Login: 
 a) O jogador vai entrar no link
 b) Apos entrar no link o jogador clica em login caso ainda nao tenha uma conta criada, vai preencher os seus dados pessoais
