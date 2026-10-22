@@ -20,22 +20,22 @@ Extensões:
 
 5.a) Utilizador selecciona cartão
 - 5.a.1) Utilizador coloca informação do cartão
-- 5.a.2) Sistema verifica a informação dada
+- 5.a.2) Sistema verifica a informação dada, retorna ao paso 6
 
 
 5.b) Utilizador selecciona mb-way
-- 5.b.1) Utilizador coloca número de telemóvel
-- 5.b.2) Sistema manda solicitude de cobro ao MB-Way
-- 5.b.3) Utilizador confirma que autorizó o pago
+- 1) Utilizador coloca número de telemóvel
+- 2) Sistema manda solicitude de cobro ao MB-Way
+- 3) Utilizador confirma que autorizó o pago, retorna ao paso 6
 
 
 5.c) Utilizador selecciona pago presencial 
-- 5.c.1) Utilizador é redireccionado para escolher entre ponto de pago de preferencia (mostra pontos específicos de venda dentro do mapa do sitio do evento)
-- 5.c.2) Utilizador selecciona posto de preferencia
-- 5.c.3) Sistema brinda uma lista de opções de horas para dar uma ideia da hora do pago (as horas são a partir das 10am e tem um interludio de 1h)
-- 5.c.4) Utilizador confirma a ora deseada
-- 5.c.5) Sistema confirma reserva de pagamento
-- 5.c.6) Sistema envia e-mail de confirmação da informação da reserva
+- 1) Utilizador é redireccionado para escolher entre ponto de pago de preferencia (mostra pontos específicos de venda dentro do mapa do sitio do evento)
+- 2) Utilizador selecciona posto de preferencia
+- 3) Sistema brinda uma lista de opções de horas para dar uma ideia da hora do pago (as horas são a partir das 10am e tem um interludio de 1h)
+- 4) Utilizador confirma a ora deseada
+- 5) Sistema confirma reserva de pagamento
+- 6) Sistema envia e-mail de confirmação da informação da reserva, retorna ao paso 9
 
 
 
