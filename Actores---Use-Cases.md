@@ -35,5 +35,6 @@ a)Clicar em cancelar torneio/ editar torneiro e depois clicar em save.
 a) Os alunos ao se inscreverem tem duas opcoes, Jogador interno / jogador externo
 b) Ao entrar na plataforma ele vai selecionar a opccao.
 c) Depois de seleccionar, caso seja um jogador interno vai se deparar com alguns beneficios, ex desconto de 15 por cento e ele vai poder aplicar. Mas deve colocar o nr de estudante para comprovar que realmente e jogador interno.
--Caso nao seja o sistema recusa a verificacao
+-Caso nao seja, o sistema recusa a verificacao
+-Caso seja mas o sistem recuse, deve verificar os dados e tentar novamente, se persistir e so ligar para a linha de apoio da LAN PARTY
 Para os externos basta so colocar jogador externo e segir com o Registro.
