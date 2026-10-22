@@ -57,15 +57,15 @@ Extensões:
 *Extensões:*
 
 3.a) Utilizador selecciona evento "futuro"
-- 1 Sistema mostra data e ora do torneio
+1. Sistema mostra data e ora do torneio
 
 3.b) Utilizador selecciona evento "ativo"
-- 1 Sistema mostra stream do torneio em tempo real
-- 2 Sistema mostra informação dos resultados actuales do torneio
+1. Sistema mostra stream do torneio em tempo real
+2. Sistema mostra informação dos resultados actuales do torneio
 
 3.c) Utilizador selecciona evento "concluido"
-- 1 Sistema mostra vídeo do torneio que ja foi feito
-- 2 Sistema mostra resultados do torneio
+1. Sistema mostra vídeo do torneio que ja foi feito
+2. Sistema mostra resultados do torneio
 
 - 3. Name: Cancelar asistencia ao evento
    Actor: UÉ User, R-User
