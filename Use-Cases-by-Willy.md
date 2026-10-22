@@ -37,14 +37,35 @@ Extensões:
 - 5) Sistema confirma reserva de pagamento
 - 6) Sistema envia e-mail de confirmação da informação da reserva, retorna ao paso 9
 
+6.a) Sistema de pago falhou
+- 1) Sistema mostra mensagem de pago não efectuado
+- 2) Utilizador clica em "aceitar"
+- 3) Sistema redericciona ao utilizador ao paso 4
 
 
-
-_- 2. Use case_
+- 2. **Use Case**
 
 **Name**: Ingresar para ver um torneio
 
 **Actor**: Non R-User, R-User- UE-User, Jogador, Ad, Gst
+
+1. Utilizador selecciona a opção de "Ver Torneios"
+2. Sistema mostra uma vista cuadrática dos torneios dividida em "futuros", "ativos" e "concluido"
+3. Utilizador selecciona o torneio de preferencia
+
+
+*Extensões:*
+
+3.a) Utilizador selecciona evento "futuro"
+- 1) Sistema mostra data e ora do torneio
+
+3.b) Utilizador selecciona evento "ativo"
+- 1) Sistema mostra stream do torneio em tempo real
+- 2) Sistema mostra informação dos resultados actuales do torneio
+
+3.c) Utilizador selecciona evento "concluido"
+- 1) Sistema mostra vídeo do torneio que ja foi feito
+- 2) Sistema mostra resultados do torneio
 
 - 3. Name: Cancelar asistencia ao evento
    Actor: UÉ User, R-User
