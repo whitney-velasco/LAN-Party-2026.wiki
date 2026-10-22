@@ -4,14 +4,14 @@
 
   Catarina as 17h50 entra no link que enviou Rodrigo e encontra a página principal com os espaços em branco para preenchir a informação de log-in, na parte de cima Catarina logra ver o botão que diz "Torneios" e da click, entra no menú dividido numa lista ordenada alfabéticamente e procura o jogo "Call of Duty Black Ops 7" dentro da lista, ao encontrar o torneio ela selecciona a opção e entra num espaço que indica que o estado do torneio é "Por ocorrer" e consegue ver na parte de abaixo um botão que diz "Ver Torneio", ao dar click ela entra no stream do NEEI do torneio e consegue ver a seu filho competir.
 
-4.Jogador Externo : Joana
+4. Jogador Externo : Joana
 Joana e uma estudante da Universidade de Coimbra, ele gosta de jogos e e muito curiosa, ela viu uma vez no stories de um amigo sobre um evento que vai decorrer na UE.
 Como jogadora externa à Universidade de Évora, a Joana quer criar uma conta na plataforma LAN Party, consultar os torneios disponíveis e inscrever-se no evento que ela prefere.
 Após a inscrição, ela quer poder escolher uma modalidade de pagamento e receber uma mensagem de confirmação, para garantir que a sua participação foi registada.
 
 Ela vai entrar na plataforma, vai fazer o login, tera uma parte para inscricao de alunos/ jogadores externos, ela vai colocar os seus dados, caso ela seja uma estudante, ela vai colocar. Em seguida ela vai receber uma mensagem de confirmacao do seu login. Ela verificara quais sao os jogos/ torneiros que mais lhe interressam e vai fazer a sua incricao e em seguida efectuara o seu pagamento que tambem recebera uma mensagem de confirmacao.
 
-5.Jogador UE: Leticia
+5. Jogador UE: Leticia
 Leticia e uma estudante finalista do curso de Engenharia informática na universidade de Évora, ela viu panfletos colados nas paredes da Universidade sobre o LAN Party, ficou interressada e decidiu aceder a plataforma atraves do QR code, ao entrar na plataforma ela se depara logo com a parte do login, depois de fazer o seu login, ela selecciona se e uma estudante interna ou externa, ela explora o site, verifica os jogos, os torneiros e fica mais interresada ainda, ela decide fazer a sua inscricao nos jogos, ela faz o pagamento e recebe uma mensagem de confirmacao.
 
 6. Administrador — Membro do NEEI: Carlos 
