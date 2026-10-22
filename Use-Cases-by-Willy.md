@@ -1,9 +1,10 @@
-J-User : Jogador,UE-User: Utilizador da Universidade, R-User: Utilizador registrado, Non R-User: Utilizador no registrado, Ad : Administrador, Gs: Gestor de Torneio
-- 1. Use Case
+J-User : Jogador,UE-User: Utilizador da Universidade, R-User: Utilizador registrado, Non R-User: Utilizador no registrado, Ad : Administrador, Gst: Gestor de Torneio
+_- 1. Use Case_
 
-Nome: Inscriverse para assistir ao Evento
+**Nome**: Inscriverse para assistir ao Evento
 
-Actores: UE-User, R-User
+**Actores**: UE-User, R-User
+
 1. Utilizador selecciona opção de "Assistir ao evento" 
 2. O utilizador selecciona a data de preferencia para assistir (tem as opções de días do evento, no caso de ser 1 presenta únicamente aquela opção)
 3. Depois de seleccionar a sua data de preferencia, o utilizador selecciona no botão "escolher método de pago"
@@ -16,18 +17,27 @@ Actores: UE-User, R-User
 - 5.a) Utilizador selecciona cartão e coloca informação do cartão
 - 5.b) Utilizador selecciona mbway e coloca número de telemóvel
 - 5.c) Utilizador selecciona pago presencial
-      1. Utilizador é redireccionado para escolher entre ponto de pago de preferencia (mostra pontos específicos de venda dentro do mapa do sitio do evento)
-      2. Utilizador selecciona posto de preferencia
-      3. Sistema brinda uma lista de opções de horas para dar uma ideia da hora do pago (as horas são a partir das 10am e tem um interludio de 1h)
-      4. Utilizador confirma a ora deseada
-      5. Sistema confirma reserva de pagamento
-      6. Sistema envia e-mail de confirmação da informação da reserva
+      
+1. Utilizador é redireccionado para escolher entre ponto de pago de preferencia (mostra pontos específicos de venda dentro do mapa do sitio do evento)
+      
+2. Utilizador selecciona posto de preferencia
+      
+3. Sistema brinda uma lista de opções de horas para dar uma ideia da hora do pago (as horas são a partir das 10am e tem um interludio de 1h)
+      
+4. Utilizador confirma a ora deseada
+      
+5. Sistema confirma reserva de pagamento
+      
+6. Sistema envia e-mail de confirmação da informação da reserva
 
 
 
 
-- 2. Name: Ingresar para ver um torneio
-   Actor: UÉ User, R-User, Non R-User
+_- 2. Use case_
+
+**Name**: Ingresar para ver um torneio
+
+**Actor**: Non R-User, R-User- UE-User, Jogador, Ad, Gst
 
 - 3. Name: Cancelar asistencia ao evento
    Actor: UÉ User, R-User
