@@ -1,5 +1,7 @@
 J-User : Jogador,UE-User: Utilizador da Universidade, R-User: Utilizador registrado, Non R-User: Utilizador no registrado, Ad : Administrador, Gs: Gestor de Torneio
-- 1. Use Case: Inscriverse para assistir ao Evento
+- 1. Use Case
+
+Nome: Inscriverse para assistir ao Evento
 
 Actores: UE-User, R-User
 1. Utilizador selecciona opção de "Assistir ao evento" 
