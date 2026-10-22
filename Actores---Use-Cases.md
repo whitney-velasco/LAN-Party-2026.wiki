@@ -25,7 +25,7 @@ b)O jogador escolhe os torneiros que quer participar,  depois de efectuar a sua 
 
 3.Criar um torneio:
 a)Essa opcao aparece so para os administradores em geral e/ou administradores dos torneios, o administrador clica em add torneio, e coloca algumas informacoes adicionais como local, data, hora.
--Caso ele receba uma mensagem "Nao e possivel criar o torneio" deve verifica a ligacao com a internet e fazer refresh;
+-Caso ele receba uma mensagem "Nao e possivel criar o torneio" deve verificar a ligacao com a internet e fazer refresh;
 
 4.Cancelar um torneio 
 a)Essa opcao tambem e so para os administradores, suponhamos que tenham falhado na data, eles podem apagar ou editar o torneio, tera uma opcao na plataforma(APAGAR TORNEIO / EDITAR TORNEIO).
